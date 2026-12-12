@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with the layout keys set to exactly their pnpm defaults (virtual-store-dir node_modules/.pnpm, node-linker isolated, modules-dir node_modules) — stays DETERMINATE (P044-T012 review P1-1)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm-def\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm-def/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\nvirtual-store-dir: node_modules/.pnpm\nnode-linker: isolated\nmodules-dir: node_modules\n"
+  },
+  "layoutId": "L44",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

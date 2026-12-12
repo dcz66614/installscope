@@ -1,0 +1,34 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-environment",
+        "path": "/work/venvs/active",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-virtual-env"
+    ],
+    "targetKind": "PYTHON_PIP_ENV",
+    "targetPath": "/work/venvs/active",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C069",
+  "input": {
+    "command": "uv pip install requests",
+    "cwd": "/work/pyproj3",
+    "environment": {
+      "VIRTUAL_ENV": "/work/venvs/active"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L27",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

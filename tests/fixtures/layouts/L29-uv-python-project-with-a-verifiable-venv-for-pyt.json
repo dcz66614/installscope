@@ -1,0 +1,11 @@
+{
+  "description": "uv Python project with a verifiable venv for --python (pyvenv.cfg marker)",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"pyproj4\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": "",
+    "venvs/py312/bin/python": "",
+    "venvs/py312/pyvenv.cfg": "home = /usr/bin\n"
+  },
+  "layoutId": "L29",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

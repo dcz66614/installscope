@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pnpm-home/global/5"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/pnpm-home"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/pnpm-home/global/5",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/pnpm-home",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/pnpm-home/global/5",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C051",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/ws-pnpm6",
+    "environment": {
+      "PNPM_HOME": "/work/pnpm-home"
+    },
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L23",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

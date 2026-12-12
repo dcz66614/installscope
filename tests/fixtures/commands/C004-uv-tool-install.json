@@ -1,0 +1,46 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "tool-dir",
+        "path": "/work/home/.local/share/uv/tools",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-bin-dir",
+        "path": "/work/home/.local/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-environment",
+        "path": "/work/home/.local/share/uv/tools/ruff",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.tool-install",
+      "uv.tool-dir"
+    ],
+    "targetKind": "UV_TOOL_ENV",
+    "targetPath": "/work/home/.local/share/uv/tools/ruff",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C004",
+  "input": {
+    "command": "uv tool install ruff",
+    "cwd": "/work/pyproj",
+    "environment": {
+      "HOME": "/work/home",
+      "UV_TOOL_DIR": "/work/home/.local/share/uv/tools"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,30 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "command.unknown-flag"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C083",
+  "input": {
+    "command": "npm install --save-dev lodash",
+    "cwd": "/work/pkg-a",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L01",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

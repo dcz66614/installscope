@@ -1,0 +1,10 @@
+{
+  "description": "uv Python project with default .venv project environment",
+  "files": {
+    ".venv": null,
+    "pyproject.toml": "[project]\nname = \"pyproj\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

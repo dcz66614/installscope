@@ -1,0 +1,53 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pnpm-home21/global/5"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/pnpm-home21"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-pnpm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/pnpm-home21/global/5",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/pnpm-home21",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/pnpm-home21/global/5",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C058",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/pkg-pnpm",
+    "environment": {
+      "PNPM_HOME": "/work/pnpm-home21"
+    },
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L21",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

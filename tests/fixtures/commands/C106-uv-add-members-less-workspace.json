@@ -1,0 +1,36 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "evidence",
+        "path": "/work/uvws2/pyproject.toml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "evidence",
+        "path": "/work/uvws2/uv.lock",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "discovery.uv-workspace-found"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C106",
+  "input": {
+    "command": "uv add requests",
+    "cwd": "/work/uvws2",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L32",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

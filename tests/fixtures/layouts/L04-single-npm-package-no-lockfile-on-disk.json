@@ -1,0 +1,8 @@
+{
+  "description": "single npm package, no lockfile on disk",
+  "files": {
+    "package.json": "{\n  \"name\": \"pkg-d\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L04",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

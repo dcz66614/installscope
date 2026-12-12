@@ -1,0 +1,9 @@
+{
+  "description": "single npm package, deep cwd src/deep/nested, no lockfile",
+  "files": {
+    "package.json": "{\n  \"name\": \"pkg-b\",\n  \"version\": \"0.1.0\"\n}\n",
+    "src/deep/nested": null
+  },
+  "layoutId": "L02",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

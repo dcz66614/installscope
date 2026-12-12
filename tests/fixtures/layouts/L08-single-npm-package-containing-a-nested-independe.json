@@ -1,0 +1,9 @@
+{
+  "description": "single npm package containing a nested independent package (no workspaces field)",
+  "files": {
+    "package.json": "{\n  \"name\": \"pkg-h\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/inner/package.json": "{\n  \"name\": \"@pkg-h/inner\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L08",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

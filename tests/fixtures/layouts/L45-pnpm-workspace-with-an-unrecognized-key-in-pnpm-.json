@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with an unrecognized key in pnpm-workspace.yaml (unknown-layout-key) — could affect the install layout, so UNKNOWN (PROJECT_BOOK.md §6.4; P044-T012 review P1-1)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm-unk\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm-unk/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\nunknown-layout-key: true\n"
+  },
+  "layoutId": "L45",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

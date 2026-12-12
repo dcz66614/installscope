@@ -1,0 +1,12 @@
+{
+  "description": "npm workspace with apps/* + packages/* members (name and path selection)",
+  "files": {
+    "apps/web/package.json": "{\n  \"name\": \"@ws/web\",\n  \"version\": \"0.1.0\"\n}\n",
+    "package-lock.json": "{\n  \"name\": \"ws-npm2\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-npm2\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"apps/*\",\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/cli/package.json": "{\n  \"name\": \"@ws/cli\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L10",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

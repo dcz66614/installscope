@@ -1,0 +1,62 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/xdg/pnpm/global/v11"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/xdg/pnpm/bin"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/xdg/pnpm/global/v11",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-instance",
+        "status": "UNKNOWN"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/xdg/pnpm/bin",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/xdg/pnpm/global/v11",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C120",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/ws-pnpm6",
+    "environment": {
+      "XDG_DATA_HOME": "/work/xdg"
+    },
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L23",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

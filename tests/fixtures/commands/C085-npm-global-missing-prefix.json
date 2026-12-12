@@ -1,0 +1,35 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-a",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "npm.global-prefix-missing"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C085",
+  "input": {
+    "command": "npm install -g lodash",
+    "cwd": "/work/pkg-a",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L01",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

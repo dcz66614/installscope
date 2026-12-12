@@ -1,0 +1,13 @@
+{
+  "description": "nested workspaces: root declares packages/** (npm + pnpm) and packages/sub declares libs/* — a package under packages/sub/libs/* matches both roots",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-compete\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/**\"\n  ]\n}\n",
+    "packages/sub/libs/x/package.json": "{\n  \"name\": \"@ws-compete/x\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/sub/package.json": "{\n  \"name\": \"@ws-compete/sub\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"libs/*\"\n  ]\n}\n",
+    "packages/sub/pnpm-workspace.yaml": "packages:\n  - \"libs/*\"\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/**\"\n"
+  },
+  "layoutId": "L40",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

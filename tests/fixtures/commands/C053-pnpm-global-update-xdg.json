@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/xdg24/pnpm/global/5"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/xdg24/pnpm"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/xdg24/pnpm/global/5",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/xdg24/pnpm",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/xdg24/pnpm/global/5",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C053",
+  "input": {
+    "command": "pnpm update -g",
+    "cwd": "/work/ws-pnpm7",
+    "environment": {
+      "XDG_DATA_HOME": "/work/xdg24"
+    },
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L24",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,45 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "tool-dir",
+        "path": "/work/home34/.local/share/uv/tools",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-bin-dir",
+        "path": "/work/home34/.local/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-environment",
+        "path": "/work/home34/.local/share/uv/tools/mypy",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.tool-install",
+      "uv.tool-dir"
+    ],
+    "targetKind": "UV_TOOL_ENV",
+    "targetPath": "/work/home34/.local/share/uv/tools/mypy",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C077",
+  "input": {
+    "command": "uv tool install mypy",
+    "cwd": "/work/toolhome",
+    "environment": {
+      "HOME": "/work/home34"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L34",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

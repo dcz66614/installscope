@@ -1,0 +1,45 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [
+      {
+        "effect": "UNKNOWN",
+        "path": "/work/ws-pnpm4/other/standalone/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm4",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm4/other/standalone",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.not-a-workspace-member"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C089",
+  "input": {
+    "command": "pnpm install",
+    "cwd": "/work/ws-pnpm4/other/standalone",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L20",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

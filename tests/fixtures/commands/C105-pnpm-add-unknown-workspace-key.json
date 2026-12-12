@@ -1,0 +1,50 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [
+      {
+        "effect": "UNKNOWN",
+        "path": "/work/ws-pnpm-unk/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "UNKNOWN",
+        "path": "/work/ws-pnpm-unk/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm-unk",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm-unk/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.unknown-workspace-key"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C105",
+  "input": {
+    "command": "pnpm add zod",
+    "cwd": "/work/ws-pnpm-unk/packages/api",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L45",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

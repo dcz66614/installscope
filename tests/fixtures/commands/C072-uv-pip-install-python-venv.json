@@ -1,0 +1,32 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-environment",
+        "path": "/work/pyproj4/venvs/py312",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-python"
+    ],
+    "targetKind": "PYTHON_PIP_ENV",
+    "targetPath": "/work/pyproj4/venvs/py312",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C072",
+  "input": {
+    "command": "uv pip install --python venvs/py312/bin/python ruff",
+    "cwd": "/work/pyproj4",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L29",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

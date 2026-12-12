@@ -1,0 +1,13 @@
+{
+  "description": "conflicting declarations: package.json#workspaces [packages/*] vs pnpm-workspace.yaml [apps/*]",
+  "files": {
+    "apps/web/package.json": "{\n  \"name\": \"@ws-mixed/web\",\n  \"version\": \"0.1.0\"\n}\n",
+    "package-lock.json": "{\n  \"name\": \"ws-mixed\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-mixed\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-mixed/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"apps/*\"\n"
+  },
+  "layoutId": "L13",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

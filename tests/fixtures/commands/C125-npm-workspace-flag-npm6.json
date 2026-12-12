@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-npm2",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm2/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "npm.workspace-version-too-old"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C125",
+  "input": {
+    "command": "npm install --workspace @ws/api",
+    "cwd": "/work/ws-npm2/packages/api",
+    "environment": {},
+    "managerVersion": "6.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L10",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

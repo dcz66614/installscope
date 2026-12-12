@@ -1,0 +1,30 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "shell.compound-command"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C003",
+  "input": {
+    "command": "cd packages/api && pnpm add zod",
+    "cwd": "/work/repo",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

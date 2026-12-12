@@ -1,0 +1,69 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-mixed/node_modules/.pnpm"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/ws-mixed/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-mixed/apps/web/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-mixed",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-mixed/apps/web",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-mixed/node_modules/.pnpm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-mixed/pnpm-lock.yaml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-mixed/apps/web/package.json",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.workspace-member",
+      "pnpm.shared-lockfile",
+      "pnpm.add-member-manifest"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-mixed/node_modules/.pnpm",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C055",
+  "input": {
+    "command": "pnpm add zod",
+    "cwd": "/work/ws-mixed/apps/web",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L13",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

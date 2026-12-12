@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project for HOME-default tool installs",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"toolhome\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L34",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

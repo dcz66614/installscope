@@ -1,0 +1,50 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [
+      {
+        "effect": "UNKNOWN",
+        "path": "/work/ws-sym/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "UNKNOWN",
+        "path": "/work/ws-sym/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-sym",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-sym/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "discovery.symlink-outside-workspace"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C094",
+  "input": {
+    "command": "pnpm install",
+    "cwd": "/work/ws-sym/packages/api",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L39",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,15 @@
+{
+  "description": "mixed repo: npm + pnpm workspace (packages/api) plus a Python project outside the JS members (tools/py)",
+  "files": {
+    "node_modules": null,
+    "package-lock.json": "{\n  \"name\": \"mixed\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"mixed\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@mixed/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n",
+    "tools/py/pyproject.toml": "[project]\nname = \"pytools\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "tools/py/uv.lock": ""
+  },
+  "layoutId": "L38",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with no packages key (root-only workspace)",
+  "files": {
+    "node_modules": null,
+    "package.json": "{\n  \"name\": \"ws-pnpm2\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "sharedWorkspaceLockfile: true\n"
+  },
+  "layoutId": "L18",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,465 @@
+/* P044-T010: InstallScope static UI styles.
+ *
+ * No remote fonts or scripts: system font stack only. Status is never
+ * color-only — every status carries a text label plus a distinct glyph
+ * and border style, so the UI stays readable in monochrome and for
+ * color-blind users. Narrow screens stack the panels in one column.
+ */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f4f4f2;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.app-subtitle {
+  margin: 0.25rem 0 0.75rem;
+  color: #444;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #c9c9c4;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.panel h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.panel h3 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1rem;
+}
+
+.panel-hint {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.9em;
+  background: #efefec;
+  padding: 0.05rem 0.25rem;
+  border-radius: 3px;
+  overflow-wrap: anywhere;
+}
+
+/* --- status labels: text first, never color-only --- */
+.status-label {
+  display: inline-block;
+  font-weight: 700;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  border: 2px solid currentColor;
+}
+
+.status-label--determinate {
+  color: #14532d;
+  background: #dcfce7;
+  border-style: solid;
+}
+
+.status-label--unknown {
+  color: #7c2d12;
+  background: #ffedd5;
+  border-style: dashed;
+}
+
+.status-label--touched {
+  color: #14532d;
+  background: #dcfce7;
+  border-style: solid;
+}
+
+.status-label--plain {
+  color: #555;
+  background: #f0f0ee;
+  border-style: dotted;
+}
+
+.status-label--effect {
+  color: #1e3a5f;
+  background: #dbeafe;
+  border-style: solid;
+}
+
+.verdict {
+  font-size: 1rem;
+}
+
+/* --- input bar --- */
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.input-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.input-grid input,
+.input-grid select {
+  font: inherit;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid #8a8a84;
+  border-radius: 4px;
+  background: #fff;
+  width: 100%;
+}
+
+.input-grid input:focus-visible,
+.input-grid select:focus-visible,
+button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 1px;
+}
+
+.version-source {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #444;
+  grid-column: 1 / -1;
+}
+
+.preset-match {
+  margin-top: 0.75rem;
+}
+
+/* --- buttons --- */
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #6b6b64;
+  border-radius: 4px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+button:hover {
+  background: #efefec;
+}
+
+.preset-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.preset-button--active {
+  border: 2px solid #14532d;
+  background: #dcfce7;
+  font-weight: 700;
+}
+
+/* --- two-column main layout (stacks on narrow screens) --- */
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.layout .landing,
+.layout .reasons {
+  grid-column: 1 / -1;
+}
+
+/* --- landing diagram --- */
+.diagram {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.35rem;
+}
+
+.diagram-step {
+  flex: 1 1 10rem;
+  border: 2px solid #6b6b64;
+  border-radius: 6px;
+  padding: 0.6rem;
+  background: #fafaf8;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  overflow-wrap: anywhere;
+}
+
+.diagram-step--resolved {
+  border-style: solid;
+  border-color: #14532d;
+  background: #f0fdf4;
+}
+
+.diagram-step--unresolved {
+  border-style: dashed;
+  border-color: #7c2d12;
+  background: #fff7ed;
+}
+
+.diagram-step-title {
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+}
+
+.diagram-edge {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.diagram-edge--determinate {
+  color: #14532d;
+}
+
+.diagram-edge--blocked {
+  color: #7c2d12;
+}
+
+.diagram-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* --- directory tree --- */
+.tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.tree-node {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.6rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+}
+
+.tree-node--touched {
+  border: 2px solid #14532d;
+  background: #f0fdf4;
+}
+
+.tree-node-label {
+  font-weight: 700;
+}
+
+.tree-node-path {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.tree-node-path--unresolved {
+  font-style: italic;
+  color: #7c2d12;
+}
+
+.tree-detail {
+  margin-top: 0.75rem;
+  border-top: 1px solid #c9c9c4;
+  padding-top: 0.5rem;
+}
+
+.tree-detail h3 {
+  margin-top: 0;
+}
+
+/* --- effect cards --- */
+.effects-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.effect-card {
+  border: 1px solid #8a8a84;
+  border-left-width: 6px;
+  border-radius: 4px;
+  padding: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+.effect-card--will-write {
+  border-left-color: #14532d;
+}
+
+.effect-card--may-write {
+  border-left-color: #a16207;
+  border-left-style: dashed;
+}
+
+.effect-card--read-only {
+  border-left-color: #555;
+  border-left-style: dotted;
+}
+
+.effect-card--delete-recreate {
+  border-left-color: #7c2d12;
+  border-left-style: double;
+}
+
+.effect-card--unknown {
+  border-left-color: #7c2d12;
+  border-left-style: dashed;
+}
+
+.effect-category {
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #555;
+}
+
+.effect-path {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.9rem;
+}
+
+.effect-reason {
+  font-size: 0.9rem;
+  color: #444;
+}
+
+/* --- reasons chain --- */
+.reasons-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.reason-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+  border: 1px solid #c9c9c4;
+  border-radius: 4px;
+  padding: 0.55rem 0.65rem;
+}
+
+.reason-index {
+  font-weight: 700;
+  color: #555;
+}
+
+.reason-rule-id code {
+  font-weight: 700;
+}
+
+.reason-message {
+  flex: 1 1 100%;
+}
+
+.reason-evidence {
+  font-size: 0.9rem;
+  color: #444;
+  overflow-wrap: anywhere;
+}
+
+.unknown-list,
+.assumptions-list {
+  margin: 0.25rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.unknown-item {
+  margin-bottom: 0.3rem;
+}
+
+/* --- import --- */
+.import input[type="file"] {
+  font: inherit;
+}
+
+.import-ok {
+  color: #14532d;
+  font-weight: 700;
+}
+
+.import-error {
+  color: #7c2d12;
+  font-weight: 700;
+}
+
+.app-footer {
+  color: #555;
+  font-size: 0.85rem;
+}
+
+/* --- narrow screens: single column --- */
+@media (max-width: 720px) {
+  .app {
+    padding: 0.5rem;
+  }
+
+  .input-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .diagram {
+    flex-direction: column;
+  }
+
+  .diagram-edge {
+    justify-content: center;
+    padding: 0.1rem 0;
+  }
+}

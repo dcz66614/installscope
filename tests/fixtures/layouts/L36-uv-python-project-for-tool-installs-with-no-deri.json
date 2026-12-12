@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project for tool installs with no derivable tool directories",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"toolhome3\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L36",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

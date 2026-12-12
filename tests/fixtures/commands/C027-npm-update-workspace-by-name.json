@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm2/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm2/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/ws-npm2/apps/web/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/ws-npm2/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-npm2/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-npm2/apps/web/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-npm2/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm2/apps/web",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.explicit-workspace",
+      "npm.install-tree-hoisted"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-npm2/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C027",
+  "input": {
+    "command": "npm update --workspace @ws/web",
+    "cwd": "/work/ws-npm2",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L10",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

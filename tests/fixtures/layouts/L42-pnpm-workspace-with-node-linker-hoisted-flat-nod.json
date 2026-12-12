@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with node-linker: hoisted (flat node_modules, no .pnpm virtual store → UNKNOWN, PROJECT_BOOK.md §6.2; P044-T012 review P1-1)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm-nl\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm-nl/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\nnode-linker: hoisted\n"
+  },
+  "layoutId": "L42",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

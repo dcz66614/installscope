@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/ws-npm/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-npm/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-npm/packages/api/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-npm/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm/packages/api",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.workspace-member",
+      "npm.install-tree-hoisted"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-npm/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C020",
+  "input": {
+    "command": "npm install zod",
+    "cwd": "/work/ws-npm/packages/api",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L09",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

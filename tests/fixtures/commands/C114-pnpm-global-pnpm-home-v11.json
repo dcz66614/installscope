@@ -1,0 +1,62 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pnpm-home/global/v11"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/pnpm-home/bin"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/pnpm-home/global/v11",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-instance",
+        "status": "UNKNOWN"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/pnpm-home/bin",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/pnpm-home/global/v11",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C114",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/ws-pnpm6",
+    "environment": {
+      "PNPM_HOME": "/work/pnpm-home"
+    },
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L23",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

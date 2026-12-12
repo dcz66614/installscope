@@ -1,0 +1,46 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "tool-dir",
+        "path": "/work/tools",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-bin-dir",
+        "path": "/work/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-environment",
+        "path": "/work/tools/black",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.tool-install",
+      "uv.tool-dir"
+    ],
+    "targetKind": "UV_TOOL_ENV",
+    "targetPath": "/work/tools/black",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C076",
+  "input": {
+    "command": "uv tool install black",
+    "cwd": "/work/pyproj",
+    "environment": {
+      "UV_TOOL_BIN_DIR": "/work/bin",
+      "UV_TOOL_DIR": "/work/tools"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L33",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

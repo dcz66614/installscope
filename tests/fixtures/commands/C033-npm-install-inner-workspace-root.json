@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-compete/packages/sub/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-compete/packages/sub/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-compete/packages/sub/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/ws-compete/packages/sub/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-compete/packages/sub/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-compete/packages/sub/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-compete/packages/sub/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-compete/packages/sub",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.workspace-member",
+      "npm.install-tree-hoisted"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-compete/packages/sub/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C033",
+  "input": {
+    "command": "npm install lodash",
+    "cwd": "/work/ws-compete/packages/sub",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L40",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

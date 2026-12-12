@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm6/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm6/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm6/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/ws-npm6/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-npm6/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-npm6/packages/api/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-npm6/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm6/packages/api",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.prefix-flag-local",
+      "npm.install-tree-hoisted"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-npm6/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C031",
+  "input": {
+    "command": "npm install --prefix packages/api lodash",
+    "cwd": "/work/ws-npm6",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L15",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

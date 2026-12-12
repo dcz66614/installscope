@@ -1,0 +1,37 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/target-dir"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-target",
+        "path": "/work/target-dir",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-target"
+    ],
+    "targetKind": "PIP_TARGET_DIR",
+    "targetPath": "/work/target-dir",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C073",
+  "input": {
+    "command": "uv pip install --target /work/target-dir ruff",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "single npm package with .npmrc stating a global prefix",
+  "files": {
+    ".npmrc": "prefix=/work/npm-global-f\n",
+    "package.json": "{\n  \"name\": \"pkg-f\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L06",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

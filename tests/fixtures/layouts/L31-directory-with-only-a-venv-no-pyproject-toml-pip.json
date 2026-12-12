@@ -1,0 +1,8 @@
+{
+  "description": "directory with only a .venv (no pyproject.toml): pip has a target, add has none",
+  "files": {
+    ".venv": null
+  },
+  "layoutId": "L31",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

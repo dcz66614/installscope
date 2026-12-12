@@ -1,0 +1,41 @@
+{
+  "ambiguous": [
+    "C003",
+    "C006",
+    "C083",
+    "C084",
+    "C085"
+  ],
+  "description": "S0 pilot subset (PROJECT_BOOK §13.2; IMPLEMENTATION_PLAN §2.4/§5 P044-T011): 12 layouts / 20 commands — 15 supported (exact match required) + 5 ambiguous (UNKNOWN required). The verifier reports this subset separately and stops the gate on failure.",
+  "layouts": [
+    "L01",
+    "L02",
+    "L09",
+    "L10",
+    "L17",
+    "L18",
+    "L21",
+    "L23",
+    "L25",
+    "L27",
+    "L30",
+    "L37"
+  ],
+  "supported": [
+    "C001",
+    "C002",
+    "C004",
+    "C005",
+    "C007",
+    "C011",
+    "C021",
+    "C024",
+    "C037",
+    "C044",
+    "C046",
+    "C051",
+    "C067",
+    "C068",
+    "C070"
+  ]
+}

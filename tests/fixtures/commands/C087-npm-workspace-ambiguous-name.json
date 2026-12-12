@@ -1,0 +1,40 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-npm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "npm.workspace-unresolved"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C087",
+  "input": {
+    "command": "npm install --workspace shared lodash",
+    "cwd": "/work/ws-npm7",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L16",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,47 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pyproj/uv.lock"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/pyproj/pyproject.toml"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "project-root",
+        "path": "/work/pyproj",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pyproj/uv.lock",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.project-lock"
+    ],
+    "targetKind": "LOCKFILE",
+    "targetPath": "/work/pyproj/uv.lock",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C061",
+  "input": {
+    "command": "uv lock",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

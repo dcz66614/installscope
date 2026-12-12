@@ -1,0 +1,62 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/repo/packages/api/node_modules/.pnpm"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/repo/packages/api/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/repo/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "package-root",
+        "path": "/work/repo/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/repo/packages/api/node_modules/.pnpm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/repo/packages/api/pnpm-lock.yaml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/repo/packages/api/package.json",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.ignore-workspace"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/repo/packages/api/node_modules/.pnpm",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C042",
+  "input": {
+    "command": "pnpm add zod --ignore-workspace",
+    "cwd": "/work/repo/packages/api",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

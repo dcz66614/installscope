@@ -1,0 +1,13 @@
+{
+  "description": "pnpm workspace for HOME/XDG-derived global installs",
+  "files": {
+    "apps/web/package.json": "{\n  \"name\": \"@ws-pnpm7/web\",\n  \"version\": \"0.1.0\"\n}\n",
+    "node_modules": null,
+    "package.json": "{\n  \"name\": \"ws-pnpm7\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@10.0.0\"\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm7/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"apps/*\"\n  - \"packages/*\"\n"
+  },
+  "layoutId": "L24",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

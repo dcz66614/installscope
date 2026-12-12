@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/pyproj/uv.lock"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pyproj/pyproject.toml"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "project-root",
+        "path": "/work/pyproj",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "project-environment",
+        "path": "/work/pyproj/.venv",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/pyproj/pyproject.toml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pyproj/uv.lock",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.project-add",
+      "uv.project-environment"
+    ],
+    "targetKind": "PYTHON_PROJECT_ENV",
+    "targetPath": "/work/pyproj/.venv",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C005",
+  "input": {
+    "command": "uv add ruff",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

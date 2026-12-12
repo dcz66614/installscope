@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [],
+    "ruleIds": [
+      "uv.pip-prefix"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C099",
+  "input": {
+    "command": "uv pip install --prefix /work/prefix ruff",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

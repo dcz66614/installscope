@@ -1,0 +1,13 @@
+{
+  "description": "npm workspace: root + packages/api + packages/web, package-lock.json at root",
+  "files": {
+    "node_modules": null,
+    "package-lock.json": "{\n  \"name\": \"ws-npm\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-npm\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-npm/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/api/src": null,
+    "packages/web/package.json": "{\n  \"name\": \"@ws-npm/web\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L09",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

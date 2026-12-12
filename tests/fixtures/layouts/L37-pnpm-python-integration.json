@@ -1,0 +1,10 @@
+{
+  "description": "pnpm workspace with Python project integration enabled — MVP unsupported, must resolve UNKNOWN (PROJECT_BOOK.md §5.2)",
+  "files": {
+    "package.json": "{\n  \"name\": \"py-pnpm\",\n  \"private\": true\n}\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n",
+    "pyproject.toml": "[project]\nname = \"py-pnpm\"\nversion = \"0.1.0\"\n"
+  },
+  "layoutId": "L37",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

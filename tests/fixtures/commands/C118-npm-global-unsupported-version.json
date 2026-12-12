@@ -1,0 +1,37 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "package-root",
+        "path": "/work/repo/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "npm.version-unsupported"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C118",
+  "input": {
+    "command": "npm install -g @google/gemini-cli",
+    "cwd": "/work/repo/packages/api",
+    "environment": {
+      "NPM_CONFIG_PREFIX": "/work/npm-global"
+    },
+    "managerVersion": "99.99.99",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,57 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/npm-global-f/lib/node_modules"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/npm-global-f/bin"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/npm-global-f/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/npm-global-f/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "bin-dir",
+        "path": "/work/npm-global-f/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-prefix",
+        "path": "/work/npm-global-f",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.global-prefix-npmrc",
+      "npm.global-target"
+    ],
+    "targetKind": "NPM_GLOBAL",
+    "targetPath": "/work/npm-global-f/lib/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C017",
+  "input": {
+    "command": "npm install -g cowsay",
+    "cwd": "/work/pkg-f",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L06",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

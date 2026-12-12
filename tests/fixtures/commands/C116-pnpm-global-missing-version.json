@@ -1,0 +1,42 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm6",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "discovery.pnpm-version-missing",
+      "pnpm.global-dirs-unknown"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C116",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/ws-pnpm6",
+    "environment": {
+      "PNPM_HOME": "/work/pnpm-home"
+    },
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L23",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

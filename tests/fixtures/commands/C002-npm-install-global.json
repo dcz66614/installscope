@@ -1,0 +1,59 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/npm-global/lib/node_modules"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/npm-global/bin"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/npm-global/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/npm-global/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "bin-dir",
+        "path": "/work/npm-global/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-prefix",
+        "path": "/work/npm-global",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.global-prefix-env",
+      "npm.global-target"
+    ],
+    "targetKind": "NPM_GLOBAL",
+    "targetPath": "/work/npm-global/lib/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C002",
+  "input": {
+    "command": "npm install -g @google/gemini-cli",
+    "cwd": "/work/repo/packages/api",
+    "environment": {
+      "NPM_CONFIG_PREFIX": "/work/npm-global"
+    },
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

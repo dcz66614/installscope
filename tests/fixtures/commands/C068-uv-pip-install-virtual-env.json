@@ -1,0 +1,34 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-environment",
+        "path": "/work/pyproj/.venv",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-virtual-env"
+    ],
+    "targetKind": "PYTHON_PIP_ENV",
+    "targetPath": "/work/pyproj/.venv",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C068",
+  "input": {
+    "command": "uv pip install ruff",
+    "cwd": "/work/pyproj",
+    "environment": {
+      "VIRTUAL_ENV": "/work/pyproj/.venv"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "npm workspace with no lockfile on disk (npm ci must fail closed)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-npm5\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-npm5/api\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L14",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

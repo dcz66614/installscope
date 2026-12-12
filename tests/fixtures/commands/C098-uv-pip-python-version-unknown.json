@@ -1,0 +1,30 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-environment",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-python"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C098",
+  "input": {
+    "command": "uv pip install --python 3.12 ruff",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

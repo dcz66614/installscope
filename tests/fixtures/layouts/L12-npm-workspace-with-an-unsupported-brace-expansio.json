@@ -1,0 +1,10 @@
+{
+  "description": "npm workspace with an unsupported brace-expansion glob (packages/{api,web})",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-npm4\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/{api,web}\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-npm4/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/web/package.json": "{\n  \"name\": \"@ws-npm4/web\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L12",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,11 @@
+{
+  "description": "npm workspace with a package outside the workspace globs (tools/helper)",
+  "files": {
+    "package-lock.json": "{\n  \"name\": \"ws-npm3\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-npm3\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-npm3/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "tools/helper/package.json": "{\n  \"name\": \"@ws-npm3/helper\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L11",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

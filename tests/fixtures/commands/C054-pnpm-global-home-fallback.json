@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/home/.local/share/pnpm/global/5"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/home/.local/share/pnpm"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/repo",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/repo/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/home/.local/share/pnpm/global/5",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/home/.local/share/pnpm",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/home/.local/share/pnpm/global/5",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C054",
+  "input": {
+    "command": "pnpm add -g tldr",
+    "cwd": "/work/repo/packages/api",
+    "environment": {
+      "HOME": "/work/home"
+    },
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

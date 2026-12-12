@@ -1,0 +1,10 @@
+{
+  "description": "pnpm workspace with no lockfile on disk (lockfile path is predicted)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm5\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm5/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n"
+  },
+  "layoutId": "L22",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

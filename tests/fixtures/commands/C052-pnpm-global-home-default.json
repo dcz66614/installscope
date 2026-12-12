@@ -1,0 +1,58 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/home24/.local/share/pnpm/global/5"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/home24/.local/share/pnpm"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm7",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-package-dir",
+        "path": "/work/home24/.local/share/pnpm/global/5",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-bin-dir",
+        "path": "/work/home24/.local/share/pnpm",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.global-dirs"
+    ],
+    "targetKind": "PNPM_GLOBAL",
+    "targetPath": "/work/home24/.local/share/pnpm/global/5",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C052",
+  "input": {
+    "command": "pnpm add -g cowsay",
+    "cwd": "/work/ws-pnpm7",
+    "environment": {
+      "HOME": "/work/home24"
+    },
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L24",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

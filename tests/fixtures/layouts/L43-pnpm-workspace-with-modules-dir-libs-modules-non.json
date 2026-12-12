@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with modules-dir: libs/modules (non-default install layout → UNKNOWN, PROJECT_BOOK.md §6.2; P044-T012 review P1-1)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm-md\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm-md/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\nmodules-dir: libs/modules\n"
+  },
+  "layoutId": "L43",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

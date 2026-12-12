@@ -1,0 +1,12 @@
+{
+  "description": "uv workspace: root project + [tool.uv.workspace] members packages/*",
+  "files": {
+    ".venv": null,
+    "packages/api/pyproject.toml": "[project]\nname = \"api\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "packages/lib/pyproject.toml": "[project]\nname = \"lib\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "pyproject.toml": "[project]\nname = \"uvws\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n[tool.uv.workspace]\nmembers = [\"packages/*\"]\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L28",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project with no .venv (VIRTUAL_ENV cases)",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"pyproj3\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L27",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

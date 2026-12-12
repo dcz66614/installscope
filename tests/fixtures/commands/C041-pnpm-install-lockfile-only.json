@@ -1,0 +1,73 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/repo/node_modules/.pnpm"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/repo/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/repo/packages/api/package.json"
+      },
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/repo/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/repo",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/repo/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/repo/node_modules/.pnpm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/repo/pnpm-lock.yaml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/repo/packages/api/package.json",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.workspace-member",
+      "pnpm.shared-lockfile",
+      "pnpm.lockfile-only"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/repo/node_modules/.pnpm",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C041",
+  "input": {
+    "command": "pnpm install --lockfile-only",
+    "cwd": "/work/repo/packages/api",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

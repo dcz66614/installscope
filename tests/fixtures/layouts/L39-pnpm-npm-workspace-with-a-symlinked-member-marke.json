@@ -1,0 +1,14 @@
+{
+  "description": "pnpm/npm workspace with a symlinked member marker (packages/link/package.json) and a member directory symlink escaping the workspace root (packages/escape -> /work/outside-pkg)",
+  "files": {
+    "../outside-pkg/package.json": "{\n  \"name\": \"outside-pkg\",\n  \"version\": \"0.1.0\"\n}\n",
+    "package.json": "{\n  \"name\": \"ws-sym\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-sym/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/escape": "SYMLINK:../../outside-pkg",
+    "packages/link/package.json": "SYMLINK:../../package.json",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n"
+  },
+  "layoutId": "L39",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

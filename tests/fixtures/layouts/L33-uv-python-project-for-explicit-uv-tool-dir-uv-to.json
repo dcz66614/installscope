@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project for explicit UV_TOOL_DIR / UV_TOOL_BIN_DIR tool installs",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"pyproj\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L33",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

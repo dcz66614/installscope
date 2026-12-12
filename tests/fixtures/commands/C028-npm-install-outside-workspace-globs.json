@@ -1,0 +1,67 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm3/tools/helper/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm3/tools/helper/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-npm3/tools/helper/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/ws-npm3/tools/helper/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-npm3/tools/helper/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-npm3/tools/helper/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-npm3/tools/helper/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm3/tools/helper",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.standalone-package"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/ws-npm3/tools/helper/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C028",
+  "input": {
+    "command": "npm install chalk",
+    "cwd": "/work/ws-npm3/tools/helper",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L11",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

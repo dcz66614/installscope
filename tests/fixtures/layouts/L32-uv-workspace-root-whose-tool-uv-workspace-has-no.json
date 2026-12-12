@@ -1,0 +1,10 @@
+{
+  "description": "uv workspace root whose [tool.uv.workspace] has no members list",
+  "files": {
+    "members/a/pyproject.toml": "[project]\nname = \"a\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "pyproject.toml": "[tool.uv.workspace]\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L32",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

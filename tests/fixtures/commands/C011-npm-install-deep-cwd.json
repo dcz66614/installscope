@@ -1,0 +1,67 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-b/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-b/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-b/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/pkg-b/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/pkg-b/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/pkg-b/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pkg-b/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-b",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.standalone-package"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/pkg-b/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C011",
+  "input": {
+    "command": "npm install eslint",
+    "cwd": "/work/pkg-b/src/deep/nested",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L02",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,57 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/npm-global2/lib/node_modules"
+      },
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/npm-global2/bin"
+      }
+    ],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/npm-global2/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/npm-global2/lib/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "bin-dir",
+        "path": "/work/npm-global2/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "global-prefix",
+        "path": "/work/npm-global2",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.global-prefix-flag",
+      "npm.global-target"
+    ],
+    "targetKind": "NPM_GLOBAL",
+    "targetPath": "/work/npm-global2/lib/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C018",
+  "input": {
+    "command": "npm install -g --prefix /work/npm-global2 typescript",
+    "cwd": "/work/pkg-a",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L01",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

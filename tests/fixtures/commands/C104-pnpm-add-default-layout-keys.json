@@ -1,0 +1,69 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-pnpm-def/node_modules/.pnpm"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "MAY_WRITE",
+        "path": "/work/ws-pnpm-def/pnpm-lock.yaml"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/ws-pnpm-def/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-pnpm-def",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-pnpm-def/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/ws-pnpm-def/node_modules/.pnpm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/ws-pnpm-def/pnpm-lock.yaml",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-pnpm-def/packages/api/package.json",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "pnpm.workspace-member",
+      "pnpm.shared-lockfile",
+      "pnpm.add-member-manifest"
+    ],
+    "targetKind": "WORKSPACE",
+    "targetPath": "/work/ws-pnpm-def/node_modules/.pnpm",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C104",
+  "input": {
+    "command": "pnpm add zod",
+    "cwd": "/work/ws-pnpm-def/packages/api",
+    "environment": {},
+    "managerVersion": "10.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L44",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

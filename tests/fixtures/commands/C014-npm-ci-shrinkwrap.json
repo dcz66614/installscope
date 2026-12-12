@@ -1,0 +1,68 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "DELETE_RECREATE",
+        "path": "/work/pkg-c/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/pkg-c/npm-shrinkwrap.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/pkg-c/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/pkg-c/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/pkg-c/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/pkg-c/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pkg-c/npm-shrinkwrap.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-c",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.standalone-package",
+      "npm.ci-rebuild"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/pkg-c/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C014",
+  "input": {
+    "command": "npm ci",
+    "cwd": "/work/pkg-c",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L03",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

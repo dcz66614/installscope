@@ -1,0 +1,10 @@
+{
+  "description": "single npm package at root, package-lock.json present",
+  "files": {
+    "node_modules": null,
+    "package-lock.json": "{\n  \"name\": \"pkg-a\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"pkg-a\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L01",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

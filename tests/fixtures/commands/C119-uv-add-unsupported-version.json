@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [],
+    "ruleIds": [
+      "uv.version-unsupported"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C119",
+  "input": {
+    "command": "uv add ruff",
+    "cwd": "/work/pyproj",
+    "environment": {},
+    "managerVersion": "99.99.99",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L25",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

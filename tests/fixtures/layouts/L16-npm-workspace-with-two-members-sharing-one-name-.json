@@ -1,0 +1,11 @@
+{
+  "description": "npm workspace with two members sharing one name (ambiguous --workspace)",
+  "files": {
+    "package-lock.json": "{\n  \"name\": \"ws-npm7\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-npm7\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/a/package.json": "{\n  \"name\": \"shared\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/b/package.json": "{\n  \"name\": \"shared\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L16",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

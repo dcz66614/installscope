@@ -1,0 +1,67 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-d/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-d/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-d/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/pkg-d/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/pkg-d/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/pkg-d/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pkg-d/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-d",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.standalone-package"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/pkg-d/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C015",
+  "input": {
+    "command": "npm install vite",
+    "cwd": "/work/pkg-d",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L04",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

@@ -1,0 +1,10 @@
+{
+  "description": "standalone pnpm package (no pnpm-workspace.yaml; pnpm ignores package.json#workspaces)",
+  "files": {
+    "node_modules": null,
+    "package.json": "{\n  \"name\": \"pkg-pnpm\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n"
+  },
+  "layoutId": "L21",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

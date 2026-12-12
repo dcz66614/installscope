@@ -1,0 +1,46 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "tool-dir",
+        "path": "/work/xdg/uv/tools",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-bin-dir",
+        "path": "/work/home35/.local/bin",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "tool-environment",
+        "path": "/work/xdg/uv/tools/ruff",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.tool-install",
+      "uv.tool-dir"
+    ],
+    "targetKind": "UV_TOOL_ENV",
+    "targetPath": "/work/xdg/uv/tools/ruff",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C078",
+  "input": {
+    "command": "uv tool install ruff",
+    "cwd": "/work/toolhome2",
+    "environment": {
+      "HOME": "/work/home35",
+      "XDG_DATA_HOME": "/work/xdg"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L35",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

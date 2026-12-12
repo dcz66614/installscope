@@ -1,0 +1,67 @@
+{
+  "expected": {
+    "directoryEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-h/packages/inner/node_modules"
+      }
+    ],
+    "lockfileEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-h/packages/inner/package-lock.json"
+      }
+    ],
+    "manifestEffects": [
+      {
+        "effect": "WILL_WRITE",
+        "path": "/work/pkg-h/packages/inner/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "target",
+        "path": "/work/pkg-h/packages/inner/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "install-tree",
+        "path": "/work/pkg-h/packages/inner/node_modules",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/pkg-h/packages/inner/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "lockfile",
+        "path": "/work/pkg-h/packages/inner/package-lock.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/pkg-h/packages/inner",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "npm.standalone-package"
+    ],
+    "targetKind": "PROJECT_LOCAL",
+    "targetPath": "/work/pkg-h/packages/inner/node_modules",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C029",
+  "input": {
+    "command": "npm install debug",
+    "cwd": "/work/pkg-h/packages/inner",
+    "environment": {},
+    "managerVersion": "11.0.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L08",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

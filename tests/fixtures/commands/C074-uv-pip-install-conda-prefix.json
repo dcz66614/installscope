@@ -1,0 +1,34 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [
+      {
+        "kind": "pip-environment",
+        "path": "/work/conda-env",
+        "status": "DETERMINATE"
+      }
+    ],
+    "ruleIds": [
+      "uv.pip-conda-prefix"
+    ],
+    "targetKind": "PYTHON_PIP_ENV",
+    "targetPath": "/work/conda-env",
+    "verdict": "DETERMINATE"
+  },
+  "fixtureId": "C074",
+  "input": {
+    "command": "uv pip install requests",
+    "cwd": "/work/pyproj3",
+    "environment": {
+      "CONDA_PREFIX": "/work/conda-env"
+    },
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L27",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

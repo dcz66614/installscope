@@ -1,0 +1,10 @@
+{
+  "description": "single npm package with npm-shrinkwrap.json instead of package-lock.json",
+  "files": {
+    "node_modules": null,
+    "npm-shrinkwrap.json": "{\n  \"name\": \"pkg-c\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"pkg-c\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L03",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

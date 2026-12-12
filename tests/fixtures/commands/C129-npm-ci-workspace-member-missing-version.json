@@ -1,0 +1,49 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [
+      {
+        "effect": "READ_ONLY",
+        "path": "/work/ws-npm/packages/api/package.json"
+      }
+    ],
+    "paths": [
+      {
+        "kind": "workspace-root",
+        "path": "/work/ws-npm",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "package-root",
+        "path": "/work/ws-npm/packages/api",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "manifest",
+        "path": "/work/ws-npm/packages/api/package.json",
+        "status": "DETERMINATE"
+      },
+      {
+        "kind": "target",
+        "status": "UNKNOWN"
+      }
+    ],
+    "ruleIds": [
+      "npm.local-member-unknown"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C129",
+  "input": {
+    "command": "npm ci",
+    "cwd": "/work/ws-npm/packages/api",
+    "environment": {},
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L09",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

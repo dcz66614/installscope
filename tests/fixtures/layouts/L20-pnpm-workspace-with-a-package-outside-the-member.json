@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with a package outside the member globs (other/standalone)",
+  "files": {
+    "other/standalone/package.json": "{\n  \"name\": \"standalone\",\n  \"version\": \"0.1.0\"\n}\n",
+    "package.json": "{\n  \"name\": \"ws-pnpm4\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm4/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\n"
+  },
+  "layoutId": "L20",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

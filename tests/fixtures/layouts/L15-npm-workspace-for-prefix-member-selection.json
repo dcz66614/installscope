@@ -1,0 +1,11 @@
+{
+  "description": "npm workspace for --prefix member selection",
+  "files": {
+    "package-lock.json": "{\n  \"name\": \"ws-npm6\",\n  \"lockfileVersion\": 3,\n  \"packages\": {}\n}\n",
+    "package.json": "{\n  \"name\": \"ws-npm6\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"workspaces\": [\n    \"packages/*\"\n  ]\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-npm6/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "packages/web/package.json": "{\n  \"name\": \"@ws-npm6/web\",\n  \"version\": \"0.1.0\"\n}\n"
+  },
+  "layoutId": "L15",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "directory with no package manifest anywhere on the chain",
+  "files": {
+    "README.md": "synthetic empty directory (no package manifest)\n"
+  },
+  "layoutId": "L07",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

@@ -1,0 +1,8 @@
+{
+  "description": "single npm package with unparseable package.json",
+  "files": {
+    "package.json": "{ not valid json\n"
+  },
+  "layoutId": "L05",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

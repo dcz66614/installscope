@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [],
+    "ruleIds": [
+      "discovery.uv-workspace-found"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C096",
+  "input": {
+    "command": "uv add requests --package nonexistent",
+    "cwd": "/work/uvws",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L28",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

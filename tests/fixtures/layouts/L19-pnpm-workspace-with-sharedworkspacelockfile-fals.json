@@ -1,0 +1,11 @@
+{
+  "description": "pnpm workspace with sharedWorkspaceLockfile: false (out of MVP scope)",
+  "files": {
+    "package.json": "{\n  \"name\": \"ws-pnpm3\",\n  \"version\": \"0.1.0\",\n  \"private\": true\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@ws-pnpm3/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"packages/*\"\nsharedWorkspaceLockfile: false\n"
+  },
+  "layoutId": "L19",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

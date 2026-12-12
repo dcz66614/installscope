@@ -1,0 +1,13 @@
+{
+  "description": "pnpm JS workspace: root + apps/web + packages/api, shared pnpm-lock.yaml (PROJECT_BOOK.md §12.1 synthetic layout)",
+  "files": {
+    "apps/web/package.json": "{\n  \"name\": \"@repo/web\",\n  \"version\": \"0.1.0\"\n}\n",
+    "node_modules": null,
+    "package.json": "{\n  \"name\": \"repo\",\n  \"private\": true,\n  \"packageManager\": \"pnpm@10.0.0\"\n}\n",
+    "packages/api/package.json": "{\n  \"name\": \"@repo/api\",\n  \"version\": \"0.1.0\"\n}\n",
+    "pnpm-lock.yaml": "lockfileVersion: '9.0'\n",
+    "pnpm-workspace.yaml": "packages:\n  - \"apps/*\"\n  - \"packages/*\"\n"
+  },
+  "layoutId": "L17",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

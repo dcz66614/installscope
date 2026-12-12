@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "directoryEffects": [],
+    "lockfileEffects": [],
+    "manifestEffects": [],
+    "paths": [],
+    "ruleIds": [
+      "uv.tool-dir"
+    ],
+    "targetKind": "UNKNOWN",
+    "verdict": "UNKNOWN"
+  },
+  "fixtureId": "C108",
+  "input": {
+    "command": "uv tool install ruff",
+    "cwd": "/work/toolhome3",
+    "environment": {},
+    "managerVersion": "0.8.0",
+    "platform": "linux",
+    "schemaVersion": "installscope.input/v1",
+    "shellDialect": "posix-simple"
+  },
+  "layoutId": "L36",
+  "schemaVersion": "installscope.fixture-command/v1"
+}

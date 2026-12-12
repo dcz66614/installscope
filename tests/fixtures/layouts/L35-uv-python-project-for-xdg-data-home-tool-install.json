@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project for XDG_DATA_HOME tool installs",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"toolhome2\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L35",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}

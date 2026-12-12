@@ -1,0 +1,9 @@
+{
+  "description": "uv Python project for UV_PROJECT_ENVIRONMENT override",
+  "files": {
+    "pyproject.toml": "[project]\nname = \"pyproj2\"\nversion = \"0.1.0\"\nrequires-python = \">=3.12\"\ndependencies = []\n",
+    "uv.lock": ""
+  },
+  "layoutId": "L26",
+  "schemaVersion": "installscope.fixture-layout/v1"
+}
